@@ -1,0 +1,25 @@
+{
+  "completed": true,
+  "execution_mode": "QUICK",
+  "started_at_utc": "2026-12-02T17:19:20.332062+00:00",
+  "completed_at_utc": "2026-12-02T17:19:24.735142+00:00",
+  "elapsed_seconds_including_imports": 4.402997116000051,
+  "under_five_minutes": true,
+  "environment": {
+    "python_version": "3.13.11",
+    "torch_version": "2.10.0+cu130",
+    "cpu_threads": 4,
+    "platform": "linux",
+    "environment_name": "2026-01-26",
+    "conda_environment": null
+  },
+  "source": {
+    "git_commit": null,
+    "git_worktree_dirty": null,
+    "notebook_code_sha256": "dac05bccd57b997855fed66cc8ff3fdfa18efe9019440debe1ee7852c0de9c78"
+  },
+  "config_id": "51d47e24908a",
+  "cache_directory": "results/nb1/51d47e24908a",
+  "selected_learning_rate": 0.003,
+  "mean_test_accuracy": 0.9003
+}

@@ -185,5 +185,84 @@
         }
       ]
     }
-  ]
+  ],
+  "legacy_artifact_reference": {
+    "git_commit": "fa0fa351ac3d523299d6ecd89c681fa67cb697af",
+    "meaning": "Commit that first stored the original results; the training-time commit was not recorded."
+  },
+  "training_provenance": {
+    "baseline_seed_0_lr_0.003.pt": {
+      "python_version": "3.11.9",
+      "torch_version": "2.10.0+cpu",
+      "cpu_threads": 4,
+      "platform": null,
+      "git_commit": null,
+      "git_worktree_dirty": null,
+      "notebook_code_sha256": null,
+      "started_at_utc": null,
+      "provenance_status": "legacy environment recovered from saved summary; training commit and timestamp were not recorded",
+      "artifact_reference_commit": "fa0fa351ac3d523299d6ecd89c681fa67cb697af"
+    },
+    "baseline_seed_1_lr_0.003.pt": {
+      "python_version": "3.11.9",
+      "torch_version": "2.10.0+cpu",
+      "cpu_threads": 4,
+      "platform": null,
+      "git_commit": null,
+      "git_worktree_dirty": null,
+      "notebook_code_sha256": null,
+      "started_at_utc": null,
+      "provenance_status": "legacy environment recovered from saved summary; training commit and timestamp were not recorded",
+      "artifact_reference_commit": "fa0fa351ac3d523299d6ecd89c681fa67cb697af"
+    },
+    "baseline_seed_2_lr_0.003.pt": {
+      "python_version": "3.11.9",
+      "torch_version": "2.10.0+cpu",
+      "cpu_threads": 4,
+      "platform": null,
+      "git_commit": null,
+      "git_worktree_dirty": null,
+      "notebook_code_sha256": null,
+      "started_at_utc": null,
+      "provenance_status": "legacy environment recovered from saved summary; training commit and timestamp were not recorded",
+      "artifact_reference_commit": "fa0fa351ac3d523299d6ecd89c681fa67cb697af"
+    },
+    "tuning_seed_123_lr_0.0003.pt": {
+      "python_version": "3.11.9",
+      "torch_version": "2.10.0+cpu",
+      "cpu_threads": 4,
+      "platform": null,
+      "git_commit": null,
+      "git_worktree_dirty": null,
+      "notebook_code_sha256": null,
+      "started_at_utc": null,
+      "provenance_status": "legacy environment recovered from saved summary; training commit and timestamp were not recorded",
+      "artifact_reference_commit": "fa0fa351ac3d523299d6ecd89c681fa67cb697af"
+    },
+    "tuning_seed_123_lr_0.001.pt": {
+      "python_version": "3.11.9",
+      "torch_version": "2.10.0+cpu",
+      "cpu_threads": 4,
+      "platform": null,
+      "git_commit": null,
+      "git_worktree_dirty": null,
+      "notebook_code_sha256": null,
+      "started_at_utc": null,
+      "provenance_status": "legacy environment recovered from saved summary; training commit and timestamp were not recorded",
+      "artifact_reference_commit": "fa0fa351ac3d523299d6ecd89c681fa67cb697af"
+    },
+    "tuning_seed_123_lr_0.003.pt": {
+      "python_version": "3.11.9",
+      "torch_version": "2.10.0+cpu",
+      "cpu_threads": 4,
+      "platform": null,
+      "git_commit": null,
+      "git_worktree_dirty": null,
+      "notebook_code_sha256": null,
+      "started_at_utc": null,
+      "provenance_status": "legacy environment recovered from saved summary; training commit and timestamp were not recorded",
+      "artifact_reference_commit": "fa0fa351ac3d523299d6ecd89c681fa67cb697af"
+    }
+  },
+  "seed_plot": "seed_accuracy.png"
 }
