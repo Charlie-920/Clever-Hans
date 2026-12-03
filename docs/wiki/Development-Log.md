@@ -77,3 +77,17 @@ Chenxi ran QUICK in the local Python 3.11 environment: all 11 code cells execute
 Charlie requested a Wiki backup and a patch overlap table for Chenxi.
 
 Codex copied the Wiki and checked all 340 table rows against the raw training files.
+
+## 3 December 2026 - Full data handoff
+
+Charlie requested the full data handoff for Chenxi.
+
+Codex wrote the data wrappers and checked 120,000 test variants in a fresh local kernel.
+
+The team still needs to confirm the neutral patch position and run the course kernel check.
+
+## 3 December 2026 - Sprint planning
+
+Charlie shared the sprint plan for the remaining coursework.
+
+The plan credits Claude for the 1 December review. Codex ran the notebook checks recorded above.
