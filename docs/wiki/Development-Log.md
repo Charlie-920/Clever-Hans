@@ -91,3 +91,11 @@ The team still needs to confirm the neutral patch position and run the course ke
 Charlie shared the sprint plan for the remaining coursework.
 
 The plan credits Claude for the 1 December review. Codex ran the notebook checks recorded above.
+
+## 3 December 2026 - Data design and NB3 prompts
+
+Charlie approved sharing the data design draft and three NB3 prediction prompts for team review.
+
+Codex drafted both documents and checked the overlap figures against the CSV.
+
+[Review PR](https://github.com/Charlie-920/Clever-Hans/pull/4)
