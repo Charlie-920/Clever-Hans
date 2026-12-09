@@ -1,0 +1,65 @@
+{
+  "description": "90% correct class patches plus 10% clean versus random incorrect patches",
+  "training_environment": {
+    "python": "3.11.18",
+    "pytorch": "2.10.0",
+    "system": "Darwin",
+    "architecture": "arm64",
+    "device": "cpu"
+  },
+  "nb2_selected_learning_rate": 0.003,
+  "training_seeds": [
+    0,
+    1,
+    2
+  ],
+  "assignment_hash": "e03ab7f0c936",
+  "wrong_test_rule": "(label + 1) % 10",
+  "rows": [
+    {
+      "seed": 0,
+      "clean_remainder": {
+        "accuracy": 0.3123,
+        "loss": 7.432672717285156,
+        "follows_false_patch": 0.6263
+      },
+      "wrong_remainder": {
+        "accuracy": 0.8343,
+        "loss": 0.5020424529075622,
+        "follows_false_patch": 0.0438
+      },
+      "wrong_remainder_best_epoch": 5,
+      "wrong_remainder_validation_accuracy": 0.9734
+    },
+    {
+      "seed": 1,
+      "clean_remainder": {
+        "accuracy": 0.3772,
+        "loss": 4.9653094856262205,
+        "follows_false_patch": 0.5522
+      },
+      "wrong_remainder": {
+        "accuracy": 0.7937,
+        "loss": 0.5770093502521515,
+        "follows_false_patch": 0.0514
+      },
+      "wrong_remainder_best_epoch": 5,
+      "wrong_remainder_validation_accuracy": 0.9739
+    },
+    {
+      "seed": 2,
+      "clean_remainder": {
+        "accuracy": 0.3295,
+        "loss": 5.160790036773681,
+        "follows_false_patch": 0.5978
+      },
+      "wrong_remainder": {
+        "accuracy": 0.8455,
+        "loss": 0.48583445324897767,
+        "follows_false_patch": 0.0437
+      },
+      "wrong_remainder_best_epoch": 5,
+      "wrong_remainder_validation_accuracy": 0.9746
+    }
+  ]
+}
